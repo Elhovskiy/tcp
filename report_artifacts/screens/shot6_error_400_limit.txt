@@ -1,0 +1,2 @@
+$ ./client/client --host 127.0.0.1 --port 12345 --client-id c_limit --client-type 1 --login user_limit --password pass_limit --file text.txt --dst ./downloads/limit.txt
+Client error: CONNECT failed: status=400, description=Too many clients connected

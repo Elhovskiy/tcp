@@ -1,0 +1,3 @@
+$ ./client/client --host 127.0.0.1 --port 12348 --client-id c_text --client-type 1 --login user_text --password pass_text --file text.txt --dst ./downloads/text.txt
+100.00% <передано 35 байт>/<всего 35 байт>
+File 'text.txt' saved to /home/yumei/project_c++/kursach/report_artifacts/downloads/text.txt

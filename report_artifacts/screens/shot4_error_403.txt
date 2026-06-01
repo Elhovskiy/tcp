@@ -1,0 +1,2 @@
+$ ./client/client --host 127.0.0.1 --port 12348 --client-id c_403 --client-type 1 --login user_403 --password pass_403 --file bin.dat --dst ./downloads/no403.bin
+Client error: FILE_REQUEST failed: status=403, description=ACCESS_DENIED

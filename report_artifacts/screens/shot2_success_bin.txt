@@ -1,0 +1,3 @@
+$ ./client/client --host 127.0.0.1 --port 12348 --client-id c_bin --client-type 2 --login user_bin --password pass_bin --file bin.dat --dst ./downloads/bin.dat
+100.00% <передано 4096 байт>/<всего 4096 байт>
+File 'bin.dat' saved to /home/yumei/project_c++/kursach/report_artifacts/downloads/bin.dat

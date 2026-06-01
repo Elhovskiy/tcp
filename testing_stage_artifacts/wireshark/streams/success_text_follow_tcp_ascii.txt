@@ -1,0 +1,64 @@
+
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 0
+Node 0: 10.2.2.2:12358
+Node 1: 10.1.1.1:50000
+56
+...4connection
+clientID=c_text
+messageID=1
+clientType=1
+
+	51
+.../response
+messageID=1
+status=200
+description=OK
+
+72
+...Dauth
+clientID=c_text
+messageID=2
+login=user_text
+password=pass_text
+
+	69
+...Aresponse
+messageID=2
+status=200
+description=AUTH_OK (registered)
+
+63
+...;file_request
+clientID=c_text
+messageID=3
+filename=text.txt
+
+	59
+...7response
+messageID=3
+status=200
+description=FILE_READY
+
+	51
+.../file
+messageID=3
+filename=text.txt
+filesize=38
+
+	38
+Hello from server text payload line 1
+
+38
+..."close
+clientID=c_text
+messageID=4
+
+	55
+...3response
+messageID=4
+status=200
+description=CLOSED
+
+===================================================================

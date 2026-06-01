@@ -1,0 +1,19 @@
+
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 0
+Node 0: 10.2.2.2:12358
+Node 1: 10.1.1.1:50000
+57
+...5connection
+clientID=c_limit
+messageID=1
+clientType=1
+
+	75
+...Gresponse
+messageID=0
+status=400
+description=Too many clients connected
+
+===================================================================

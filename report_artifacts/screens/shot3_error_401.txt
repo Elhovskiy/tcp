@@ -1,0 +1,2 @@
+$ ./client/client --host 127.0.0.1 --port 12348 --client-id c_auth --client-type 1 --login user_text --password wrong --file text.txt --dst ./downloads/no401.txt
+Client error: AUTH failed: status=401, description=AUTH_ERROR

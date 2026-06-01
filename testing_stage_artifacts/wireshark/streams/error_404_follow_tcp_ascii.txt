@@ -1,0 +1,44 @@
+
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 0
+Node 0: 10.2.2.2:12358
+Node 1: 10.1.1.1:50000
+55
+...3connection
+clientID=c_404
+messageID=1
+clientType=1
+
+	51
+.../response
+messageID=1
+status=200
+description=OK
+
+69
+...Aauth
+clientID=c_404
+messageID=2
+login=user_404
+password=pass_404
+
+	69
+...Aresponse
+messageID=2
+status=200
+description=AUTH_OK (registered)
+
+65
+...=file_request
+clientID=c_404
+messageID=3
+filename=missing.txt
+
+	63
+...;response
+messageID=3
+status=404
+description=FILE_NOT_FOUND
+
+===================================================================

@@ -1,0 +1,3 @@
+$ cat transfer.log
+2026-04-21 15:21:32 clientID=c_text login=user_text filename=text.txt bytes=35
+2026-04-21 15:21:32 clientID=c_bin login=user_bin filename=bin.dat bytes=4096
